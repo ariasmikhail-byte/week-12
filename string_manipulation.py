@@ -1,4 +1,4 @@
-# Student Name: [Your Name]
+# Student Name: Mikhail Arias
 # Course: CMP 131
 # Week: 12
 # Lab: 1
